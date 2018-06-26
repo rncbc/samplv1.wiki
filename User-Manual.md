@@ -18,24 +18,24 @@ _example xfade method_
 
 It's also possible to use both methods at the same time.
 
-# Env. Time
+### Env. Time
 
 - what is the purpose of this knob? Influences all ADSR release times?
 
-# Fun with LFO
+### Fun with LFO
 
 - nearly granulating the sounds: 
 
 _example_
 
-# 2 for the price of 1
+### 2 for the price of 1
 
 - examples to exploit the A and B option musically
 - links to examples to be heard
 - explain the left/right difference in LFO panning and volume
 
-# Effects
+### Effects
 
 Chorus, flanger, phaser, delay, reverb are the main effects. There i also a compressor and a limiter that is turned on by default.
 
-# NSM (Non Session management
+### NSM (Non Session management
