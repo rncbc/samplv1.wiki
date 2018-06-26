@@ -6,7 +6,7 @@ a LV2 instrument plug-in.
 
 **2 different looping strategies**
 
-- Zero looping method (always active. Why?)
+- Zero looping method
 good for clearly pitched sounds
 - Xfade method
 right choise for non-pitched sounds
