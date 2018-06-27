@@ -4,6 +4,8 @@ Features:
 * a LV2 instrument plug-in.
 
 This sampler does take in mono and stereo samples, but the stereo samples are mixed into mono. This has to do with some settings using the LFO to be able to pan this mono (or mixed-stereo-to-mono sample) in a stereofield.
+
+Another highlight of Samplv1 is the ability to import different tuning scales (see below).
   
 ### 2 different looping strategies
 
@@ -18,9 +20,10 @@ _example xfade method_
 
 It's also possible to use both methods at the same time.
 
-### Env. Time
+### Some knobs and how...
 
-- what is the purpose of this knob? Influences all ADSR release times?
+Env. Time- what is the purpose of this knob? Influences all ADSR release times?
+- why most knobs have a middle setting by default
 
 ### Fun with LFO
 
@@ -37,5 +40,13 @@ _example_
 ### Effects
 
 Chorus, flanger, phaser, delay, reverb are the main effects. There i also a compressor and a limiter that is turned on by default.
+
+### Tuning
+
+Somewhat hidden under the Help menu, the Configure can be found. There a a tab for Options, Progams, Controllers where midi CC can be edited, and the tab Tuning. 
+
+This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokker.org/scala/) files (scl). As default, Samplv1 opens with the familiar 12-notes-in-an-octave Equal Temperament tuning scale, but the Tuning option lets you import whatever scale you like. Why not create & import a Scala file that divides an octave in 48 notes? Great for subtle changes in sound while you play...
+
+Normally you would want to import another file: Keyboard mapping (kbm). This is where you assign the anchor key around where your own scale will be. In the example of 48-notes-in-an-octave, you can assign for the keyboard - and thus in your DAW - the C2 as an anchor point from the 48 notes up or down will be.
 
 ### NSM (Non Session management
