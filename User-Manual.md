@@ -14,7 +14,7 @@ Looping in Samplv1 is done by choosing one of the two different methods. If one 
 
 _example zero method_
 
-2.  Xfade method - the right choice for non-pitched sounds. The sample fade out/fade out system allows for fades with a maximum of 2000 samples.
+2.  Xfade method - the right choice for non-pitched sounds. The sample fade out/fade out system allows for fades with a maximum of 2000 samples. EDIT: it depends:) it's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter.
 
 _example xfade method_
 
