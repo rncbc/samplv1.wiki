@@ -27,9 +27,9 @@ Another highlight of Samplv1 is the ability to import different tuning scales (s
 Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
 
 A description of the 2 looping methods:
-1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/grains.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
+1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/vuur_loop.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
 
-2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket.ogg) is an example of a more abstract sound that uses the Xfade loop method.
+2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
 
 It's also possible to set both methods at the same time.
 
