@@ -60,7 +60,7 @@ Normally you would want to import another file: Keyboard mapping (kbm). This is 
 ### NSM (Non Session management)
 
 What does that look like? Watch and learn:
-![NSM](http://members.home.nl/mag.knevel/samplv1/NSM.png)
+![NSM](http://www/geluidsmanvanhetnoorden.nl/Z-picturesNSM.png)
 
 
 
