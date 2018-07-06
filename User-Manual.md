@@ -9,7 +9,7 @@ Another highlight of Samplv1 is the ability to import different tuning scales (s
   
 ### 2 different looping strategies
 
-![NSM](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
+![loop methods](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
 
 Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
 
@@ -54,6 +54,8 @@ Chorus, flanger, phaser, delay, reverb are the main effects. Present is also a c
 ### Tuning
 
 Somewhat hidden under the Help menu, the Configure window can be found. There a a tab for Options, Programs, Controllers where midi CC can be edited, and the tab Tuning. 
+
+![Tuning](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/tuning.png)
 
 This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokker.org/scala/) files (scl). As default, Samplv1 opens with the familiar 12-notes-in-an-octave Equal Temperament tuning scale, but the Tuning option lets you import whatever scale you like. Why not create & import a Scala file that divides an octave in 48 notes? Great for subtle changes in sound while you play...
 
