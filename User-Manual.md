@@ -9,6 +9,8 @@ Another highlight of Samplv1 is the ability to import different tuning scales (s
   
 ### 2 different looping strategies
 
+![NSM](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
+
 Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
 
 A description of the 2 looping methods:
