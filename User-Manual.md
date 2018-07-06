@@ -60,3 +60,5 @@ Normally you would want to import another file: Keyboard mapping (kbm). This is 
 ### NSM (Non Session management)
 ![NSM](http://members.home.nl/mag.knevel/samplv1/NSM.png)
 
+![startstop](http://members.home.nl/mag.knevel/The%20Blue%20Connection/startstop.png)
+
