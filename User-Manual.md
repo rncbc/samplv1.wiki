@@ -58,6 +58,5 @@ This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokk
 Normally you would want to import another file: Keyboard mapping (kbm). This is where you assign the anchor key around where your own scale will be. In the example of 48-notes-in-an-octave, you can assign for the keyboard - and thus in your DAW - the C2 as an anchor point from the 48 notes up or down will be.
 
 ### NSM (Non Session management)
-
-file:///media/menno/datae/onderzoek/Samplv1/NSM.png
+![NSM](http://members.home.nl/mag.knevel/samplv1/NSM.png)
 
