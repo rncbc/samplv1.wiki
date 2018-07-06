@@ -9,12 +9,14 @@ Another highlight of Samplv1 is the ability to import different tuning scales (s
   
 ### 2 different looping strategies
 
-Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop you like or produce a click in the looped sound, try the other one. This way, a perfect loop is guaranteed!
-1.  Zero looping method - good for clearly pitched sounds. As close as possible to the loop values you choose, this method looks for zero crossings in the sample. 
+Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
+
+A description of the 2 looping methods:
+1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. 
 
 _example zero method_
 
-2.  Xfade method - the right choice for non-pitched sounds. The sample fade out/fade out system allows for fades with a maximum of 2000 samples. EDIT: it depends:) it's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter.
+2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter.
 
 _example xfade method_
 
@@ -31,19 +33,25 @@ Env. Time- what is the purpose of this knob? Influences all ADSR release times?
 
 _example_
 
-### 2 for the price of 1
+- stereo panning of mono sound
+
+_example_
+
+### 2 samplers for the price of 1!
 
 - examples to exploit the A and B option musically
-- links to examples to be heard
+
+_example_
+
 - explain the left/right difference in LFO panning and volume
 
 ### Effects
 
-Chorus, flanger, phaser, delay, reverb are the main effects. There i also a compressor and a limiter that is turned on by default.
+Chorus, flanger, phaser, delay, reverb are the main effects. Present is also a compressor and a limiter (turned on by default).
 
 ### Tuning
 
-Somewhat hidden under the Help menu, the Configure can be found. There a a tab for Options, Progams, Controllers where midi CC can be edited, and the tab Tuning. 
+Somewhat hidden under the Help menu, the Configure window can be found. There a a tab for Options, Programs, Controllers where midi CC can be edited, and the tab Tuning. 
 
 This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokker.org/scala/) files (scl). As default, Samplv1 opens with the familiar 12-notes-in-an-octave Equal Temperament tuning scale, but the Tuning option lets you import whatever scale you like. Why not create & import a Scala file that divides an octave in 48 notes? Great for subtle changes in sound while you play...
 
