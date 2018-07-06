@@ -1,12 +1,22 @@
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/total.png)
 
+## Overview
+
 The all purpose old-school sampler for Linux. Samplv1 is an all-digital polyphonic sampler synthesizer with stereo fx.
 Features:
 * a pure stand-alone JACK client with JACK-session, NSM (Non Session management) and both JACK MIDI and ALSA MIDI input support; 
 * a LV2 instrument plug-in.
 
-This sampler does take in mono and stereo samples, but the stereo samples are mixed into mono. This has to do with some settings using the LFO to be able to pan this mono (or mixed-stereo-to-mono sample) in a stereofield.
+You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it.
+
+This sampler accepts mono and stereo samples, but the stereo samples are mixed into mono. This has to do with some settings using the LFO to be able to pan this mono sound (or mixed-stereo-to-mono sample) in a stereo field.
+
+The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
+
+- what does DEF mean?
+
+Right clicking a knob lets you assign a MIDI controller.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
   
@@ -17,15 +27,11 @@ Another highlight of Samplv1 is the ability to import different tuning scales (s
 Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
 
 A description of the 2 looping methods:
-1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. 
+1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/grains.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
 
-_example zero method_
+2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket.ogg) is an example of a more abstract sound that uses the Xfade loop method.
 
-2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter.
-
-_example xfade method_
-
-It's also possible to use both methods at the same time.
+It's also possible to set both methods at the same time.
 
 ### Some knobs and how...
 
