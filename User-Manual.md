@@ -47,7 +47,7 @@ Panning - pans the sample
 Effects - send sample to effects
 Volume - total volume output
   
-### 2 different looping strategies
+# 2 different looping strategies
 
 ![loop methods](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
 
@@ -61,7 +61,7 @@ loop-start point (fade-in) with the same number of N samples immediately before 
 
 It's also possible to set both methods at the same time.
 
-### Fun with LFO
+# Fun with LFO
 
 - nearly granulating the sounds: 
 
@@ -71,7 +71,7 @@ _example_
 
 _example_
 
-### 2 samplers for the price of 1!
+# 2 samplers for the price of 1!
 
 - examples to exploit the A and B option musically
 
@@ -79,13 +79,13 @@ _example_
 
 - explain the left/right difference in LFO panning and volume
 
-### Effects
+# Effects
 
 [https://en.wikipedia.org/wiki/Chorus_effect](Chorus), [https://en.wikipedia.org/wiki/Flanging](flanger), [https://en.wikipedia.org/wiki/Phaser_(effect)](phaser), [https://en.wikipedia.org/wiki/Delay_(audio_effect)](delay), [https://en.wikipedia.org/wiki/Reverberation](reverb) are the main effects. They can be found in the Effects tab on the top of Samplv1. Present is also a [https://en.wikipedia.org/wiki/Dynamic_range_compression](compressor) and a [https://en.wikipedia.org/wiki/Limiter](limiter) (turned on by default).
 
 The main tab, under the OUT section, you can find how much of the direct signal will be fed to the effects.
 
-### Tuning
+# Tuning
 
 Somewhat hidden under the Help menu, the Configure window can be found. There a a tab for Options, Programs, Controllers where midi CC can be edited, and the tab Tuning. 
 
@@ -95,7 +95,7 @@ This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokk
 
 Normally you would want to import another file: Keyboard mapping (kbm). This is where you assign the anchor key around where your own scale will be. In the example of 48-notes-in-an-octave, you can assign for the keyboard - and thus in your DAW - the C2 as an anchor point from the 48 notes up or down will be.
 
-### NSM
+# NSM
 
 Samplv1 supports the NSM  (Non Session management).
 And what may  that look like, you ask? Watch and learn:
