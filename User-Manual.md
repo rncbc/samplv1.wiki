@@ -14,7 +14,7 @@ This sampler accepts mono and stereo samples, but the stereo samples are mixed i
 
 The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
-- what does DEF mean?
+In the DEF(inite) part of Samplv1, one can make some "overall" settings.
 
 Right clicking a knob lets you assign a MIDI controller.
 
@@ -29,14 +29,19 @@ Looping in Samplv1 is done by choosing one of the two different methods. If one 
 A description of the 2 looping methods:
 1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/vuur_loop.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
 
-2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
+2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. the cross-fade runs as a mix of the N samples immediately preceding the
+loop-start point (fade-in) with the same number of N samples immediately before the loop-end point (fade-out). It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
 
 It's also possible to set both methods at the same time.
 
 ### Some knobs and how...
 
-Env. Time- what is the purpose of this knob? Influences all ADSR release times?
-- why most knobs have a middle setting by default
+Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
+
+Env.Time scale goes like this:
+ Auto:   (0) => sample-length / 2
+  min:   0.1 => 5 msec/stage
+  max: 100.0 => 5 secs/stage
 
 ### Fun with LFO
 
