@@ -39,9 +39,10 @@ It's also possible to set both methods at the same time.
 Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
 
 Env.Time scale goes like this:
- Auto:   (0) => sample-length / 2
-  min:   0.1 => 5 msec/stage
-  max: 100.0 => 5 secs/stage
+
+* Auto:   (0) => sample-length / 2
+* min:   0.1 => 5 msec/stage
+* max: 100.0 => 5 secs/stage
 
 ### Fun with LFO
 
