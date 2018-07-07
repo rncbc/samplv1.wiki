@@ -76,9 +76,10 @@ This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokk
 
 Normally you would want to import another file: Keyboard mapping (kbm). This is where you assign the anchor key around where your own scale will be. In the example of 48-notes-in-an-octave, you can assign for the keyboard - and thus in your DAW - the C2 as an anchor point from the 48 notes up or down will be.
 
-### NSM (Non Session management)
+### NSM
 
-What does that look like? Watch and learn:
+Samplv1 supports the NSM  (Non Session management).
+And what may  that look like, you ask? Watch and learn:
 ![NSM](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/NSM.png)
 
 
