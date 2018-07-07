@@ -19,7 +19,7 @@ Right clicking a knob lets you assign a MIDI controller.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
-### ## GEN
+### GEN
 
 
 Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
