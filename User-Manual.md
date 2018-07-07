@@ -1,7 +1,7 @@
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/total.png)
 
-## Overview
+# Overview
 
 The all purpose old-school sampler for Linux. Samplv1 is an all-digital polyphonic sampler synthesizer with stereo fx.
 Features:
@@ -30,17 +30,17 @@ Env.Time scale goes like this:
 * min:   0.1 => 5 msec/stage
 * max: 100.0 => 5 secs/stage
 
-# DCF
+### DCF
 
-# LFO
+### LFO
 
-# DCA
+### DCA
 
-# DEF
+### DEF
 
 In the DEF(inite) part of Samplv1, one can make some "overall" or global settings.
 
-# OUT
+### OUT
 
 Width - creates a stereo effect out of a mono sound
 Panning - pans the sample
