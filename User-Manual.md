@@ -14,11 +14,38 @@ This sampler accepts mono and stereo samples, but the stereo samples are mixed i
 
 The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
-In the DEF(inite) part of Samplv1, one can make some "overall" settings.
 
 Right clicking a knob lets you assign a MIDI controller.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
+
+# GEN
+
+
+Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
+
+Env.Time scale goes like this:
+
+* Auto:   (0) => sample-length / 2
+* min:   0.1 => 5 msec/stage
+* max: 100.0 => 5 secs/stage
+
+# DCF
+
+# LFO
+
+# DCA
+
+# DEF
+
+In the DEF(inite) part of Samplv1, one can make some "overall" or global settings.
+
+# OUT
+
+Width - creates a stereo effect out of a mono sound
+Panning - pans the sample
+Effects - send sample to effects
+Volume - total volume output
   
 ### 2 different looping strategies
 
@@ -33,16 +60,6 @@ A description of the 2 looping methods:
 loop-start point (fade-in) with the same number of N samples immediately before the loop-end point (fade-out). It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
 
 It's also possible to set both methods at the same time.
-
-### Some knobs and how...
-
-Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
-
-Env.Time scale goes like this:
-
-* Auto:   (0) => sample-length / 2
-* min:   0.1 => 5 msec/stage
-* max: 100.0 => 5 secs/stage
 
 ### Fun with LFO
 
@@ -64,7 +81,9 @@ _example_
 
 ### Effects
 
-Chorus, flanger, phaser, delay, reverb are the main effects. Present is also a compressor and a limiter (turned on by default).
+[https://en.wikipedia.org/wiki/Chorus_effect](Chorus), [https://en.wikipedia.org/wiki/Flanging](flanger), [https://en.wikipedia.org/wiki/Phaser_(effect)](phaser), [https://en.wikipedia.org/wiki/Delay_(audio_effect)](delay), [https://en.wikipedia.org/wiki/Reverberation](reverb) are the main effects. They can be found in the Effects tab on the top of Samplv1. Present is also a [https://en.wikipedia.org/wiki/Dynamic_range_compression](compressor) and a [https://en.wikipedia.org/wiki/Limiter](limiter) (turned on by default).
+
+The main tab, under the OUT section, you can find how much of the direct signal will be fed to the effects.
 
 ### Tuning
 
