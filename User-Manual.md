@@ -81,7 +81,7 @@ _example_
 
 # Effects
 
-[https://en.wikipedia.org/wiki/Chorus_effect](Chorus), [https://en.wikipedia.org/wiki/Flanging](flanger), [https://en.wikipedia.org/wiki/Phaser_(effect)](phaser), [https://en.wikipedia.org/wiki/Delay_(audio_effect)](delay), [https://en.wikipedia.org/wiki/Reverberation](reverb) are the main effects. They can be found in the Effects tab on the top of Samplv1. Present is also a [https://en.wikipedia.org/wiki/Dynamic_range_compression](compressor) and a [https://en.wikipedia.org/wiki/Limiter](limiter) (turned on by default).
+[Chorus](https://en.wikipedia.org/wiki/Chorus_effect), [flanger](https://en.wikipedia.org/wiki/Flanging), [phaser](https://en.wikipedia.org/wiki/Phaser_(effect)), [delay](https://en.wikipedia.org/wiki/Delay_(audio_effect)), [reverb](https://en.wikipedia.org/wiki/Reverberation) are the main effects. They can be found in the Effects tab on the top of Samplv1. Present is also a [compressor](https://en.wikipedia.org/wiki/Dynamic_range_compression) and a [limiter](https://en.wikipedia.org/wiki/Limiter) (turned on by default).
 
 The main tab, under the OUT section, you can find how much of the direct signal will be fed to the effects.
 
