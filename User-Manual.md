@@ -12,8 +12,6 @@ You need to attach a physical or software music keyboard with the right MIDI cha
 
 This sampler accepts mono and stereo samples, but the stereo samples are mixed into mono. This has to do with some settings using the LFO to be able to pan this mono sound (or mixed-stereo-to-mono sample) in a stereo field.
 
-The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
-
 Right clicking a knob lets you assign a MIDI controller. Middle clicking resets the knob to its default value.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
@@ -45,6 +43,8 @@ Env.Time scale goes like this:
 * max: 100.0 => 5 secs/stage
 
 # _DCF section_
+
+The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
 # _LFO section_
 
