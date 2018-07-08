@@ -71,6 +71,10 @@ Panning - pans the sample
 Effects - send sample to effects
 Volume - total volume output
 
+***
+
+***
+
 # 2 samplers for the price of 1!
 
 - examples to exploit the A and B option musically
