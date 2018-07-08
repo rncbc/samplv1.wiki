@@ -18,11 +18,11 @@ Right clicking a knob lets you assign a MIDI controller. Middle clicking resets 
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
-### GEN
+# _GEN section_
 
 After importing the sample, push the Loop switch. The loop start locater and loop end locater are at the very edges of the sample. Drag them to change the start and end time of the loop.
 
-# 2 different looping strategies
+### 2 different looping strategies
 
 ![loop methods](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
 
@@ -44,11 +44,11 @@ Env.Time scale goes like this:
 * min:   0.1 => 5 msec/stage
 * max: 100.0 => 5 secs/stage
 
-### DCF
+# _DCF section_
 
-### LFO
+# _LFO section_
 
-# Fun with LFO
+### Fun with LFO
 
 - nearly granulating the sounds: 
 
@@ -58,13 +58,13 @@ _example_
 
 _example_
 
-### DCA
+# _DCA section_
 
-### DEF
+# _DEF section_
 
 In the DEF(inite) part of Samplv1, one can make some "overall" or global settings.
 
-### OUT
+# _OUT section_
 
 Width - creates a stereo effect out of a mono sound
 Panning - pans the sample
