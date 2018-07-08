@@ -14,15 +14,29 @@ This sampler accepts mono and stereo samples, but the stereo samples are mixed i
 
 The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
-
-Right clicking a knob lets you assign a MIDI controller.
+Right clicking a knob lets you assign a MIDI controller. Middle clicking resets the knob to its default value.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
 ### GEN
 
+After importing the sample, push the Loop switch. The loop start locater and loop end locater are at the very edges of the sample. Drag them to change the start and end time of the loop.
 
-Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
+# 2 different looping strategies
+
+![loop methods](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
+
+Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
+
+A description of the 2 looping methods:
+1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/vuur_loop.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
+
+2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. the cross-fade runs as a mix of the N samples immediately preceding the
+loop-start point (fade-in) with the same number of N samples immediately before the loop-end point (fade-out). It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
+
+It's also possible to set both methods at the same time, but that could be called "overkill" :)
+
+The knob Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
 
 Env.Time scale goes like this:
 
@@ -33,6 +47,16 @@ Env.Time scale goes like this:
 ### DCF
 
 ### LFO
+
+# Fun with LFO
+
+- nearly granulating the sounds: 
+
+_example_
+
+- stereo panning of mono sound
+
+_example_
 
 ### DCA
 
@@ -46,30 +70,6 @@ Width - creates a stereo effect out of a mono sound
 Panning - pans the sample
 Effects - send sample to effects
 Volume - total volume output
-  
-# 2 different looping strategies
-
-![loop methods](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
-
-Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
-
-A description of the 2 looping methods:
-1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/vuur_loop.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
-
-2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. the cross-fade runs as a mix of the N samples immediately preceding the
-loop-start point (fade-in) with the same number of N samples immediately before the loop-end point (fade-out). It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
-
-It's also possible to set both methods at the same time.
-
-# Fun with LFO
-
-- nearly granulating the sounds: 
-
-_example_
-
-- stereo panning of mono sound
-
-_example_
 
 # 2 samplers for the price of 1!
 
