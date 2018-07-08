@@ -66,10 +66,10 @@ In the DEF(inite) part of Samplv1, one can make some "overall" or global setting
 
 # _OUT section_
 
-Width - creates a stereo effect out of a mono sound
-Panning - pans the sample
-Effects - send sample to effects
-Volume - total volume output
+* Width - creates a stereo effect out of a mono sound
+* Panning - pans the sample
+* Effects - send sample to effects
+* Volume - total volume output
 
 ***
 
