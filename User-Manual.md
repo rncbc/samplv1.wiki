@@ -18,6 +18,8 @@ Another highlight of Samplv1 is the ability to import different tuning scales (s
 
 # _GEN section_
 
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/GEN.png)
+
 After importing the sample, push the Loop switch. The loop start locater and loop end locater are at the very edges of the sample. Drag them to change the start and end time of the loop.
 
 ### 2 different looping strategies
@@ -44,9 +46,13 @@ Env.Time scale goes like this:
 
 # _DCF section_
 
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCF.png)
+
 The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
 # _LFO section_
+
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/LFO.png)
 
 ### Fun with LFO
 
@@ -60,11 +66,17 @@ _example_
 
 # _DCA section_
 
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCA.png)
+
 # _DEF section_
+
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DEF.png)
 
 In the DEF(inite) part of Samplv1, one can make some "overall" or global settings.
 
 # _OUT section_
+
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/OUT.png)
 
 * Width - creates a stereo effect out of a mono sound
 * Panning - pans the sample
@@ -84,6 +96,8 @@ _example_
 - explain the left/right difference in LFO panning and volume
 
 # Effects
+
+![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/effects.png)
 
 [Chorus](https://en.wikipedia.org/wiki/Chorus_effect), [flanger](https://en.wikipedia.org/wiki/Flanging), [phaser](https://en.wikipedia.org/wiki/Phaser_(effect)), [delay](https://en.wikipedia.org/wiki/Delay_(audio_effect)), [reverb](https://en.wikipedia.org/wiki/Reverberation) are the main effects. They can be found in the Effects tab on the top of Samplv1. Present is also a [compressor](https://en.wikipedia.org/wiki/Dynamic_range_compression) and a [limiter](https://en.wikipedia.org/wiki/Limiter) (turned on by default).
 
