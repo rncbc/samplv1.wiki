@@ -16,6 +16,9 @@ Right clicking a knob lets you assign a MIDI controller. Middle clicking resets 
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
+As with all of the v1's, Samplv1 has audio inputs that mix down with the main synth outputs, then feed the fx stage thru to the main audio outputs; this has been found convenient for some hosts that allow more than one instrument plugin instances in a daisy-chain fashion, sharing the same MIDI input
+eg. qtractor ;)
+
 # _GEN section_
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/GEN.png)
