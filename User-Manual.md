@@ -92,11 +92,7 @@ In the DEF(inite) part of Samplv1, one can make some "overall" or global setting
 
 # 2 samplers for the price of 1!
 
-- examples to exploit the A and B option musically
-
-_example_
-
-- explain the left/right difference in LFO panning and volume
+Samplv1 has 2 separate main windows: A + B. A sample is loaded for both A + B, but all other sound manipulating controllers can contain different values. This turns A and B into some kind of presets; the active window will be the sounding one.  
 
 # Effects
 
