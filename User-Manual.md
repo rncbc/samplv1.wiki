@@ -8,6 +8,9 @@ Features:
 * a pure stand-alone JACK client with JACK-session, NSM (Non Session management) and both JACK MIDI and ALSA MIDI input support; 
 * a LV2 instrument plug-in.
 
+Once a sample is loaded (by dragging in a sample or rightclicking and opening a sample), this sample undergoes manipulations going from left to right and top to bottom. Then effects, following the same rule.
+So: **sample into GEN --> DCF -->LFO --> DCA --> DEF --> OUT ((if effects are used) --> CHORUS --> FLANGER --> PHASER --> DELAY --> REVERB --> DYNAMIC)**
+
 You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it.
 
 This sampler accepts mono and stereo samples, but the stereo samples are mixed into mono. This has to do with some settings using the LFO to be able to pan this mono sound (or mixed-stereo-to-mono sample) in a stereo field.
@@ -56,6 +59,14 @@ Env.Time scale goes like this:
 
 The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
+There is an Envelope knob in the DCF, which is kinda special. The applied envelope (ADSR) will be relative to the frequency set by the Cutoff setting. This means that with an Envelope setting higher than 0 (1 to 100), the filter of the ADSR will be opening the Cutoff frequency even more, following this ADSR curve, while settings of the Envelope lower than 0 (-1 to -100) will close the filter according to an inverted ADSR curve. In other words, the Cutoff setting is the anchor point and with a Envelope setting of 0, the ADSR will have no impact on the sound.
+
+_example Envelope positive ADSR_
+
+_example Envelope negative ADSR_
+
+Please also note the **note:** above on the Envelope Time.
+
 # _LFO section_
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/LFO.png)
@@ -73,6 +84,10 @@ _example_
 # _DCA section_
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCA.png)
+
+The DCA is equipped with the well-know ADSR envelope curve. Please also note the **note:** above on the Envelope Time.
+
+The DCA Volume knob stands for the envelope *amount* as applied to all DCA EG stages as horizontal attenuation (when < 100.0).
 
 # _DEF section_
 
