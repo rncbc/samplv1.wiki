@@ -42,7 +42,7 @@ loop-start point (fade-in) with the same number of N samples immediately before 
 It's also possible to set both methods at the same time, but that could be called "overkill" :)
 
 **note:**
-The knob Env.Time has great influence on the envelope of ALL sections containing the ADSR (Attack/Decay/Sustain/Release)function.This knob stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
+The knob Env.Time has great influence on the envelopes of ALL sections containing the ADSR (Attack/Decay/Sustain/Release)function.This knob stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
 
 Env.Time scale goes like this:
 
