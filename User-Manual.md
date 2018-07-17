@@ -9,7 +9,9 @@ Features:
 * a LV2 instrument plug-in.
 
 Once a sample is loaded (by dragging in a sample or rightclicking and opening a sample), this sample undergoes manipulations going from left to right and top to bottom. Then effects, following the same rule.
-So: **sample into GEN --> DCF -->LFO --> DCA --> DEF --> OUT ((if effects are used) --> CHORUS --> FLANGER --> PHASER --> DELAY --> REVERB --> DYNAMIC)**
+So: 
+* sample into GEN --> DCF -->LFO --> DCA --> DEF --> OUT 
+* and if effects are used --> CHORUS --> FLANGER --> PHASER --> DELAY --> REVERB --> DYNAMIC
 
 You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it.
 
