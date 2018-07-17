@@ -23,7 +23,9 @@ eg. qtractor ;)
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/GEN.png)
 
-After importing the sample, push the Loop switch. The loop start locater and loop end locater are at the very edges of the sample. Drag them to change the start and end time of the loop.
+After importing the sample, push the Loop switch. The loop start locator and loop end locator are at the very edges of the sample. Drag them to change the start and end time of the loop. From there on you can set the start locator, that means the place from where the sample will start playing.
+
+The Frame-time format can be set in Help --> Configure --> Options, that lets you choose between time display or frames (which is default).
 
 ### 2 different looping strategies
 
@@ -39,7 +41,8 @@ loop-start point (fade-in) with the same number of N samples immediately before 
 
 It's also possible to set both methods at the same time, but that could be called "overkill" :)
 
-The knob Env.Time stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
+**note:**
+The knob Env.Time has great influence on the envelope of ALL sections containing the ADSR (Attack/Decay/Sustain/Release)function.This knob stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
 
 Env.Time scale goes like this:
 
