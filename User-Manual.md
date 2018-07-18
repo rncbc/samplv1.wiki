@@ -21,7 +21,7 @@ Right clicking a knob lets you assign a MIDI controller. Middle clicking resets 
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
-As with all of the v1's, Samplv1 has audio inputs that mix down with the main synth outputs, then feed the fx stage thru to the main audio outputs; this has been found convenient for some hosts that allow more than one instrument plugin instances in a daisy-chain fashion, sharing the same MIDI input
+As with all of the [Vee One Suite](http://www.rncbc.org/drupal/node/1896), Samplv1 has audio inputs that mix down with the main synth outputs, then feed the fx stage thru to the main audio outputs; this has been found convenient for some hosts that allow more than one instrument plugin instances in a daisy-chain fashion, sharing the same MIDI input
 eg. qtractor ;)
 
 # _GEN section_
@@ -29,8 +29,6 @@ eg. qtractor ;)
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/GEN.png)
 
 After importing the sample, push the Loop switch. The loop start locator and loop end locator are at the very edges of the sample. Drag them to change the start and end time of the loop. From there on you can set the start locator, that means the place from where the sample will start playing.
-
-The Frame-time format can be set in Help --> Configure --> Options, that lets you choose between time display or frames (which is default).
 
 ### 2 different looping strategies
 
@@ -44,7 +42,9 @@ A description of the 2 looping methods:
 2.  Xfade method - the right choice for non-pitched sounds. The sample fade in/fade out system allows for settings of a maximum of 2000 samples. the cross-fade runs as a mix of the N samples immediately preceding the
 loop-start point (fade-in) with the same number of N samples immediately before the loop-end point (fade-out). It's either the length to the loop-start point or half of the whole loop interval length (in frames or samples), whichever is shorter. [This](http://www.geluidsmanvanhetnoorden.nl/web_media/basket_loop.ogg) is an example of a more abstract sound that uses the Xfade loop method.
 
-It's also possible to set both methods at the same time, but that could be called "overkill" :)
+It's also possible to set both methods at the same time, but that could be viewed as "overkill" :)
+
+The Frame-time format can be set in Help --> Configure --> Options, that lets you choose between time display or frames (which is default).
 
 **note:**
 The knob Env.Time has great influence on the envelopes of ALL sections containing the ADSR (Attack/Decay/Sustain/Release)function.This knob stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
@@ -67,7 +67,7 @@ _example Envelope positive ADSR_
 
 _example Envelope negative ADSR_
 
-Please also note the **note:** above on the Envelope Time.
+Please also note the **note** above regarding the Envelope Time knob.
 
 # _LFO section_
 
@@ -87,7 +87,7 @@ _example_
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCA.png)
 
-The DCA is equipped with the well-know ADSR envelope curve. Please also note the **note:** above on the Envelope Time.
+The DCA is equipped with the well-know ADSR envelope curve. Please also note the **note** above regarding the Envelope Time knob.
 
 The DCA Volume knob stands for the envelope *amount* as applied to all DCA EG stages as horizontal attenuation (when < 100.0).
 
@@ -101,9 +101,10 @@ In the DEF(inite) part of Samplv1, one can make some "overall" or global setting
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/OUT.png)
 
+The output section of Samplv1:
 * Width - creates a stereo effect out of a mono sound
 * Panning - pans the sample
-* Effects - send sample to effects
+* Effects - send sample to effects (in the Effects Tab)
 * Volume - total volume output
 
 ***
