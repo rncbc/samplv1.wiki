@@ -7,6 +7,7 @@ The all purpose old-school sampler for Linux. Samplv1 is an all-digital polyphon
 Features:
 * a pure stand-alone JACK client with JACK-session, NSM (Non Session management) and both JACK MIDI and ALSA MIDI input support; 
 * a LV2 instrument plug-in.
+* all knobs and buttons can be Midified using Midi Controllers.
 
 Once a sample is loaded (by dragging in a sample or rightclicking and opening a sample), this sample undergoes manipulations going from left to right and top to bottom. Then effects, following the same rule.
 So: 
@@ -34,7 +35,8 @@ After importing the sample, push the Loop switch. The loop start locator and loo
 
 ![loop methods](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/looping.png)
 
-Looping in Samplv1 is done by choosing one of the two different methods. If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
+Looping in Samplv1 is done by choosing one of the two different methods. The looping mode must be turned on by pressing the button named "Loop".
+If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
 
 A description of the 2 looping methods:
 1.  Zero looping method - good for clearly pitched sounds, such as guitar, piano etc..  This looping method looks for zero crossings in the sample near to the loop values you have choosen. Here is an [example](http://www.geluidsmanvanhetnoorden.nl/web_media/vuur_loop.ogg) of a voice in loop, singing the word "vuur" (= fire in Dutch).
@@ -75,7 +77,12 @@ Please also note the **note** above regarding the Envelope Time knob.
 
 ### Fun with LFO
 
-- nearly granulating the sounds: 
+The most important knobs of this section to explore as a start are Panning and Volume. Be sure to have them or set them to 0. You can do this easily by middleclicking the mouse and the value goes to their default settings (=0 in this case). From that point it is time to explore the LFO; it can lead from simple tremolo sounds to nearly granulating sounds.
+
+Setting the Volume values bigger or smaller intensifies the tremolo effect, in the frequency as set with BPM and Rate.
+The ADSR envelope allows you, if you use a higher setting of the Attack, to gradually let the tremolo effect appear in the samplesound. If set to 0, it kicks in right away.
+
+Same story with the Panning. And the Sweep/Pitch combination and Cutoff/Resonance combo can all be triggered by this LFO waveform and speed and ADSR settings, opening possibilities to create some crazy stuff.
 
 _example_
 
