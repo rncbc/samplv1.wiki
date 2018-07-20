@@ -90,6 +90,9 @@ _example_
 
 _example_
 
+LFO Sync is whether the LFO duty-cycle starts anew on each note-on or
+it's free-running instead.
+
 # _DCA section_
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCA.png)
@@ -109,7 +112,7 @@ In the DEF(inite) part of Samplv1, one can make some "overall" or global setting
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/OUT.png)
 
 The output section of Samplv1:
-* Width - creates a stereo effect out of a mono sound
+* Width - creates a stereo effect out of a mono sound. It is "stereo width" as from simple M/S (mid/side) processing
 * Panning - pans the sample
 * Effects - send sample to effects (in the Effects Tab)
 * Volume - total volume output
