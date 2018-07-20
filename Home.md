@@ -4,4 +4,4 @@ Features:
 * a pure stand-alone JACK client with JACK-session, NSM (Non Session management) and both JACK MIDI and ALSA MIDI input support; 
 * a LV2 instrument plug-in.
 
-Please check the User Manual in the Wiki!
+Please check the User Manual in the Wiki for further information!
