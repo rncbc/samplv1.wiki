@@ -10,12 +10,10 @@ Features:
 
 Once a sample is loaded (by dragging in a sample or rightclicking and opening a sample), this sample undergoes manipulations going from left to right and top to bottom. Then effects, following the same rule.
 So: 
-* sample into GEN --> DCF -->LFO --> DCA --> DEF --> OUT 
+* sample into GEN --> DCF -->LFO --> DCA --> OUT 
 * and if effects are used --> CHORUS --> FLANGER --> PHASER --> DELAY --> REVERB --> DYNAMIC
 
-You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it.
-
-This sampler accepts mono and stereo samples, but the stereo samples are mixed into mono. This has to do with some settings using the LFO to be able to pan this mono sound (or mixed-stereo-to-mono sample) in a stereo field.
+You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it. Sample stereo characteristics are kept all the way, maybe affected thru LFO Panning, until the final OUTput stage where M/S processing is done (Width knob).
 
 Right clicking a knob lets you assign a MIDI controller. Middle clicking resets the knob to its default value.
 
