@@ -75,8 +75,6 @@ Please also note the **note** above regarding the Envelope Time knob.
 
 ![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/LFO.png)
 
-### Fun with LFO
-
 The most important knobs of this section to explore as a start are Panning and Volume. Be sure to have them or set them to 0. You can do this easily by middleclicking the mouse and the value goes to their default settings (=0 in this case). From that point it is time to explore the LFO; it can lead from simple tremolo sounds to nearly granulating sounds.
 
 Setting the Volume values bigger or smaller intensifies the tremolo effect, in the frequency as set with BPM and Rate.
@@ -84,14 +82,16 @@ The ADSR envelope allows you, if you use a higher setting of the Attack, to grad
 
 Same story with the Panning. And the Sweep/Pitch combination and Cutoff/Resonance combo can all be triggered by this LFO waveform and speed and ADSR settings, opening possibilities to create some crazy stuff.
 
-_example_
+LFO Sync is whether the LFO duty-cycle starts anew on each note-on or it's free-running instead.
 
-- stereo panning of mono sound
+### Fun with LFO
 
-_example_
+The LFO has great impact on the sound of the sample. Have a listen to some examples - all based on the sound sample of the female's voice singing the word "vuur";
+* [example 1](http://members.home.nl/mag.knevel/samplv1/out_of_control.ogg)
+* [example 2](http://members.home.nl/mag.knevel/samplv1/soar_throat.ogg)
+* [example 3](http://members.home.nl/mag.knevel/samplv1/alien.ogg)
 
-LFO Sync is whether the LFO duty-cycle starts anew on each note-on or
-it's free-running instead.
+Higher frequency settings allows for Ring Modulation, while other textures reminds of the Granular effect.
 
 # _DCA section_
 
