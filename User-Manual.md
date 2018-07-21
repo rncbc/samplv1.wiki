@@ -1,5 +1,4 @@
-
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/samplv1_2.png)
+![overview](http://members.home.nl/mag.knevel/samplv1/overview.png) 
 
 # Overview
 
@@ -27,7 +26,7 @@ eg. qtractor ;)
 
 # _GEN section_
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/GEN.png)
+![total](http://members.home.nl/mag.knevel/samplv1/GEN.png) 
 
 After importing the sample, push the Loop switch. The loop start locator and loop end locator are at the very edges of the sample. Drag them to change the start and end time of the loop. From there on you can set the start locator, that means the place from where the sample will start playing.
 
