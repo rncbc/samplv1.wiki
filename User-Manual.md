@@ -13,20 +13,20 @@ So:
 * sample into GEN --> DCF -->LFO --> DCA --> OUT 
 * and if effects are used --> CHORUS --> FLANGER --> PHASER --> DELAY --> REVERB --> DYNAMIC
 
-You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it. Sample stereo characteristics are kept all the way, maybe affected thru LFO Panning, until the final OUTput stage where M/S processing is done (Width knob).
+You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it. Mono or stereo samples can be imported. Sample stereo characteristics are kept all the way, maybe affected thru LFO Panning, until the final OUTput stage where M/S processing is done (Width knob).
 
 Right clicking a knob lets you assign a MIDI controller. Middle clicking resets the knob to its default value.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
 As with all of the [Vee One Suite](http://www.rncbc.org/drupal/node/1896), Samplv1 has audio inputs that mix down with the main synth outputs, then feed the fx stage thru to the main audio outputs; this has been found convenient for some hosts that allow more than one instrument plugin instances in a daisy-chain fashion, sharing the same MIDI input
-eg. qtractor ;)
+eg. [qtractor](https://qtractor.sourceforge.io/).
 
 # _GEN section_
 
 ![GEN](http://members.home.nl/mag.knevel/samplv1/GEN2.png) 
 
-After importing the sample, push the Loop switch. The loop start locator and loop end locator are at the very edges of the sample. Drag them to change the start and end time of the loop. From there on you can set the start locator, that means the place from where the sample will start playing.
+After importing the sample, push the Loop switch. The loop start locator and loop end locator are at the very edges of the sample. Drag them to change the start and end time of the loop. From there on you can set the start locator, that means the place from where the sample will start playing. An end locator is also included, it can be found at the very right edge of the sample window. Drag to move locators, or enter the frame or time values directly.
 
 ### 2 different looping strategies
 
@@ -43,7 +43,7 @@ loop-start point (fade-in) with the same number of N samples immediately before 
 
 It's also possible to set both methods at the same time, but that could be viewed as "overkill" :)
 
-The Frame-time format can be set in Help --> Configure --> Options, that lets you choose between time display or frames (which is default).
+The Frame-time format of the loop settings can be set in Help --> Configure --> Options, that lets you choose between time display or frames (which is default).
 
 **note:**
 The knob Env.Time has great influence on the envelopes of ALL sections containing the ADSR (Attack/Decay/Sustain/Release)function.This knob stands for "Envelope Time" and sets the common run length, duration or timeout if you prefer for the EG (Envelope Generator; DCF, LFO and DCA) stages that are time-related (ie. Attack, Decay and Release).
