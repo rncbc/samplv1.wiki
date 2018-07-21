@@ -146,7 +146,7 @@ Normally you would want to import another file: Keyboard mapping (kbm). This is 
 
 Samplv1 supports the NSM  (Non Session management).
 And what may  that look like, you ask? Watch and learn:
-![NSM](http://members.home.nl/mag.knevel/samplv1/NSM.png)
+![NSM](http://members.home.nl/mag.knevel/samplv1/NSM2.png)
 
 
 
