@@ -58,7 +58,7 @@ Env.Time scale goes like this:
 
 # _DCF section_
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCF.png)
+![DCF](http://members.home.nl/mag.knevel/samplv1/DCF.png)
 
 The filter section lets you set the cutoff frequency en resonance using Lowpass, Bandpass, Highpass and Bandreject - all with different depths or colors: 12 dB/oct, 24 dB/oct, Biquad and Formant. An envelope for the filter can be set.
 
@@ -72,12 +72,12 @@ Please also note the **note** above regarding the Envelope Time knob.
 
 # _LFO section_
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/LFO.png)
+![LFO](http://members.home.nl/mag.knevel/samplv1/LFO.png)
 
 The most important knobs of this section to explore as a start are Panning and Volume. Be sure to have them or set them to 0. You can do this easily by middleclicking the mouse and the value goes to their default settings (=0 in this case). From that point it is time to explore the LFO; it can lead from simple tremolo sounds to nearly granulating sounds.
 
 Setting the Volume values bigger or smaller intensifies the tremolo effect, in the frequency as set with BPM and Rate.
-The ADSR envelope allows you, if you use a higher setting of the Attack, to gradually let the tremolo effect appear in the samplesound. If set to 0, it kicks in right away.
+The ADSR envelope allows you, if you use a higher setting of the Attack, to gradually let the tremolo effect appear in the sample sound. If set to 0, it kicks in right away.
 
 Same story with the Panning. And the Sweep/Pitch combination and Cutoff/Resonance combo can all be triggered by this LFO waveform and speed and ADSR settings, opening possibilities to create some crazy stuff.
 
@@ -94,7 +94,7 @@ Higher frequency settings allows for Ring Modulation, while other textures remin
 
 # _DCA section_
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DCA.png)
+![DCA](http://members.home.nl/mag.knevel/samplv1/DCA.png)
 
 The DCA is equipped with the well-know ADSR envelope curve. Please also note the **note** above regarding the Envelope Time knob.
 
@@ -102,13 +102,13 @@ The DCA Volume knob stands for the envelope *amount* as applied to all DCA EG st
 
 # _DEF section_
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/DEF.png)
+![DEF](http://members.home.nl/mag.knevel/samplv1/DEF.png)
 
 In the DEF(inite) part of Samplv1, one can make some "overall" or global settings.
 
 # _OUT section_
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/OUT.png)
+![OUT](http://members.home.nl/mag.knevel/samplv1/OUT.png)
 
 The output section of Samplv1:
 * Width - creates a stereo effect out of a mono sound. It is "stereo width" as from simple M/S (mid/side) processing
@@ -126,7 +126,7 @@ Samplv1 has 2 separate main windows: A + B. A sample is loaded for both A + B, b
 
 # Effects
 
-![total](http://www.geluidsmanvanhetnoorden.nl/samplv1/effects.png)
+![effects](http://members.home.nl/mag.knevel/samplv1/effects.png)
 
 [Chorus](https://en.wikipedia.org/wiki/Chorus_effect), [flanger](https://en.wikipedia.org/wiki/Flanging), [phaser](https://en.wikipedia.org/wiki/Phaser_(effect)), [delay](https://en.wikipedia.org/wiki/Delay_(audio_effect)), [reverb](https://en.wikipedia.org/wiki/Reverberation) are the main effects. They can be found in the Effects tab on the top of Samplv1. Present is also a [compressor](https://en.wikipedia.org/wiki/Dynamic_range_compression) and a [limiter](https://en.wikipedia.org/wiki/Limiter) (turned on by default).
 
@@ -136,7 +136,7 @@ The main tab, under the OUT section, you can find how much of the direct signal 
 
 Somewhat hidden under the Help menu, the Configure window can be found. There a a tab for Options, Programs, Controllers where midi CC can be edited, and the tab Tuning. 
 
-![Tuning](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/tuning.png)
+![Tuning](http://members.home.nl/mag.knevel/samplv1/tuning.png)
 
 This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokker.org/scala/) files (scl). As default, Samplv1 opens with the familiar 12-notes-in-an-octave Equal Temperament tuning scale, but the Tuning option lets you import whatever scale you like. Why not create & import a Scala file that divides an octave in 48 notes? Great for subtle changes in sound while you play...
 
@@ -146,7 +146,7 @@ Normally you would want to import another file: Keyboard mapping (kbm). This is 
 
 Samplv1 supports the NSM  (Non Session management).
 And what may  that look like, you ask? Watch and learn:
-![NSM](http://www.geluidsmanvanhetnoorden.nl/Z-pictures/NSM.png)
+![NSM](http://members.home.nl/mag.knevel/samplv1/NSM.png)
 
 
 
