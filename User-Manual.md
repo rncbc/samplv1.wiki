@@ -32,7 +32,7 @@ After importing the sample, push the Loop switch. The loop start locator and loo
 
 ### 2 different looping strategies
 
-![loop methods](http://members.home.nl/mag.knevel/samplv1/looping.png)
+![loop methods](http://members.home.nl/mag.knevel/samplv1/loop.png)
 
 Looping in Samplv1 is done by choosing one of the two different methods. The looping mode must be turned on by pressing the button named "Loop".
 If one method does not produce the loop result you like and produces a click in the looped sound, try the other one. This way, a perfect loop is guaranteed, whatever your sample!
