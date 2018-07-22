@@ -146,5 +146,6 @@ Samplv1 supports the NSM  (Non Session management).
 And what may  that look like, you ask? Watch and learn:
 ![NSM](http://members.home.nl/mag.knevel/samplv1/NSM2.png)
 
+manual written by Menno Knevel, July 2018
 
 
