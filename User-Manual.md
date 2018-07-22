@@ -111,12 +111,10 @@ In the DEF(inite) part of Samplv1, one can make some "overall" or global setting
 ![OUT](http://members.home.nl/mag.knevel/samplv1/OUT.png)
 
 The output section of Samplv1:
-* Width - creates a stereo effect out of a mono sound. It is "stereo width" as from simple M/S (mid/side) processing
+* Width - creates a stereo effect. It is a "stereo width" as from simple M/S (mid/side) processing
 * Panning - pans the sample
 * Effects - send sample to effects (in the Effects Tab)
 * Volume - total volume output
-
-***
 
 ***
 
