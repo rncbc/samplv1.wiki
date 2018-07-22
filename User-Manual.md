@@ -111,8 +111,8 @@ In the DEF(inite) part of Samplv1, one can make some "overall" or global setting
 ![OUT](http://members.home.nl/mag.knevel/samplv1/OUT.png)
 
 The output section of Samplv1:
-* Width - creates a stereo effect. It is a "stereo width" as from simple M/S (mid/side) processing
-* Panning - pans the sample
+* Width - creates the stereo effect when a stereo sample is imported. It is a "stereo width" as from simple M/S (mid/side) processing. The Left channel of the sample will be at the left (and the right on the contrary) when setting = 100, with setting = -100 the left and right channel of the stereo sample will be inverted.
+* Panning - pans the mono sample in the stereo panorama, using a stereo sample it attenuates the Left or Right channel.
 * Effects - send sample to effects (in the Effects Tab)
 * Volume - total volume output
 
