@@ -62,9 +62,11 @@ The filter section lets you set the cutoff frequency en resonance using Lowpass,
 
 There is an Envelope knob in the DCF, which is kinda special. The applied envelope (ADSR) will be relative to the frequency set by the Cutoff setting. This means that with an Envelope setting higher than 0 (1 to 100), the filter of the ADSR will be opening the Cutoff frequency even more, following this ADSR curve, while settings of the Envelope lower than 0 (-1 to -100) will close the filter according to an inverted ADSR curve. In other words, the Cutoff setting is the anchor point and with a Envelope setting of 0, the ADSR will have no impact on the sound.
 
-_example Envelope positive ADSR_
+A demonstration that shows the influence of Envelope settings:
+* [Envelope settings > 0](http://members.home.nl/mag.knevel/samplv1/DCF_up.ogg): ADSR opens the filter from the anchor point as set with the Cutoff knob.
+* [Envelope settings < 0](http://members.home.nl/mag.knevel/samplv1/DCF_down.ogg): ADSR closes the filter from the anchor point as set with the Cutoff knob.
 
-_example Envelope negative ADSR_
+**All the knobs in Samplv1 that have this positive AND negative value option behave this way; they are relative to an achor point. Several ones can be found in the LFO section....**
 
 Please also note the **note** above regarding the Envelope Time knob.
 
