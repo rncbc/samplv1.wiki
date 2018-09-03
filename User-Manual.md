@@ -54,6 +54,8 @@ Env.Time scale goes like this:
 * min:   0.1 => 5 msec/stage
 * max: 100.0 => 5 secs/stage
 
+The **tuning** and the **octave** knobs allow for a tuning offset respectively in semitones and in octaves .
+If the **glide** knob is larger than 0, the synth will glide between the frequencies of subsequent notes (portamento), with a speed determined by the parameter. A larger value corresponds to a slower speed.
 # _DCF section_
 
 ![DCF](http://members.home.nl/mag.knevel/samplv1/DCF.png)
