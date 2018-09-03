@@ -148,7 +148,8 @@ Somewhat hidden under the Help menu, the Configure window can be found. There a 
 
 ![Tuning](http://members.home.nl/mag.knevel/samplv1/tuning.png)
 
-This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokker.org/scala/) files (scl). As default, Samplv1 opens with the familiar 12-notes-in-an-octave Equal Temperament tuning scale, but the Tuning option lets you import whatever scale you like. Why not create & import a Scala file that divides an octave in 48 notes? Great for subtle changes in sound while you play...
+This Tuning is pretty cool as it lets you import [Scala](http://www.huygens-fokker.org/scala/) files (scl). As default, Samplv1 opens with the familiar 12-notes-in-an-octave Equal Temperament tuning scale, but the Tuning option lets you import whatever scale you like. Why not create & import a Scala file that divides an octave in 48 notes? Great for subtle changes in sound while you play...  
+A large collection of over 4700 scale files for Scala is also available for download [here](http://www.huygens-fokker.org/scala/downloads.html#scales).  
 
 Normally you would want to import another file: Keyboard mapping (kbm). This is where you assign the anchor key around where your own scale will be. In the example of 48-notes-in-an-octave, you can assign for the keyboard - and thus in your DAW - the C2 as an anchor point from the 48 notes up or down will be.
 
