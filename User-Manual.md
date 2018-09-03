@@ -15,7 +15,9 @@ So:
 
 You need to attach a physical or software music keyboard with the right MIDI channel corresponding to the MIDI channel of Samplv1 to get sound out of it. Mono or stereo samples can be imported. Sample stereo characteristics are kept all the way, maybe affected thru LFO Panning, until the final OUTput stage where M/S processing is done (Width knob).
 
-Right clicking a knob lets you assign a MIDI controller. Middle clicking resets the knob to its default value.
+Right clicking a knob lets you assign a MIDI controller. Middle clicking resets the knob to its default value.  
+
+You can create, load, save, reset and delete **presets** and the opened  presets will then appear in the dropdown menu for future uses.
 
 Another highlight of Samplv1 is the ability to import different tuning scales (see below).
 
