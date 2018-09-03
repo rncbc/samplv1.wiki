@@ -108,6 +108,13 @@ The DCA Volume knob stands for the envelope *amount* as applied to all DCA EG st
 ![DEF](http://members.home.nl/mag.knevel/samplv1/DEF.png)
 
 In the DEF(inite) part of Samplv1, one can make some "overall" or global settings.
+Pitch bend sensitivity : Scaling value for the effect of the pitchbend controller on the pitch.
+Modulation wheel sensitivity : Scaling value for the effect of the modulation wheel controller on the amplitude of modulation of the pitch.
+Pressure sensitivity : Scaling value for the effect of the pressure (after-touch) on the volume.
+Velocity sensitivity : Scaling value for the effect of the velocity (note-on) on the volume.
+Channel : MIDI channel that this synth should listen to, or OMNI to listen to all. 
+Mono.. : Switches the voice assigment of the synth between Poly, Mono and Legato.
+In polyphonic mode there is a polyphony of 32 voices.
 
 # _OUT section_
 
