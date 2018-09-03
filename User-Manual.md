@@ -144,7 +144,7 @@ The main tab, under the OUT section, you can find how much of the direct signal 
 
 # Tuning
 
-Somewhat hidden under the Help menu, the Configure window can be found. There a a tab for Options, Programs, Controllers where midi CC can be edited, and the tab Tuning. 
+Somewhat hidden under the Help menu, the Configure window can be found. There a a tab for Options where you can select knob styles and the theme, Programs where you can create program banks to switch easily between them, Controllers where midi CC can be edited, and the tab Tuning. 
 
 ![Tuning](http://members.home.nl/mag.knevel/samplv1/tuning.png)
 
